@@ -1,5 +1,0 @@
-{
-    "yaml.schemas": {
-        "https://json.schemastore.org/github-workflow.json": "file:///mnt/storage/projects/LibrarianDocs/.github/workflows/deploy.yml"
-    }
-}
